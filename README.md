@@ -54,7 +54,7 @@ Velog의 댓글·좋아요·팔로워 소식을 놓치는 게 불편해서 만�
 | 프로젝트 | 소개 | 맡은 부분 | 기술 |
 | --- | --- | --- | --- |
 | [문제메이트](https://github.com/0JDaEun/moonje-mate) | 키워드나 사진으로 연습문제를 만드는 앱 (팀, 2024) | 문제 보관함, 최종 통합 | Flutter, OpenAI API, Supabase |
-| [FitTech](https://github.com/0JDaEun/fittech) | 요가 자세 인식과 운동 추천 웹 (팀, 2024) | 설문 데이터 구조화와 저장 | Flask, MediaPipe, Supabase |
+| [FitTech](https://github.com/0JDaEun/fittech) | 요가 자세 인식과 운동 추천 웹 (팀, 2024) | 설문 화면, 설문 데이터 처리, 추천 결과 연결 | Flask, MediaPipe, Supabase |
 | [SAFEcam](https://github.com/0JDaEun/SAFEcam) + [API](https://github.com/0JDaEun/watermark_api) | 촬영한 사진에 보호용 노이즈를 입히는 카메라 시제품 (2025) | 앱과 이미지 처리 서버 | Flutter, Flask, PyTorch |
 
 <br>
